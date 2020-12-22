@@ -22,4 +22,18 @@ The scripts used for the analysis are the following:
      ratios_graphing.py
      tests.py
 
+### `axis_convergence.py`
+This file contains the iteration algorithm detailed in Hong et. al. (2013). The user calls `iterate` to start the computation:
 
+**```iterate(p, M_last=[1, 1, 1], maxiter=10e2, converge_radius=10e-4)```**
+
+**Input:** 
+- `p`: 3-D positions and velocities of each star in the globular clusters for each time step. 
+- `M_last`: The eigenvalues of the previous frame for optimization. (default: `[1, 1, 1]`)
+- `maxiter`: the maximum number of iterations before the algorithm times out (default: `10e2`)
+- `converge_radius`: stopping condition for the algorithm
+
+
+**Output:** 
+- `M`: eigenvalues for the cluster's mass matrix
+- `evecs`: the eigenvectors of the cluster's mass matrix. Used largely for debugging and visualization of the coordinate system.
