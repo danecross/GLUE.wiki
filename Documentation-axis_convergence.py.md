@@ -1,4 +1,4 @@
-__all of the below functions can be found in the /lib/ folder__
+__all of the below functions can be found in /lib/axis_convergence.py __
 
 This file contains the iteration algorithm detailed in Hong et. al. (2013) as well as a few different modifications to this algorithm to fit the needs of our analyses. 
 
