@@ -19,47 +19,10 @@ This is where all of the data from the nbody6++ runs are stored, as well as the 
 
 These are the plots of the axis ratio results. `plotted_ratios.png` is a 1x3 panel of all of the ratios together and `*_analysis.png` are the individual measurements and resulting ratios.
 
-## Scripts
-The scripts used for the analysis are the following:
+## lib
 
-     axis_convergence.py
-     ratios_graphing.py
-     extract_ratios.py
-     extract_ratios_script.sh
-     tests.py
+This is a library of functions that are used in the analyses. Detailed descriptions of what the functions in the library do are listed in the [Documentation Page](https://github.com/danecross/SIDM_GC_axis_ratios/wiki/Documentation).
 
-### `axis_convergence.py`
-This file contains the iteration algorithm detailed in Hong et. al. (2013). The user calls `iterate` to start the computation:
+## scripts
 
-**```iterate(p, M_last=[1, 1, 1], maxiter=10e2, converge_radius=10e-4)```**
-
-**Input:** 
-- `p`: 3-D positions and velocities of each star in the globular clusters for each time step. 
-- `M_last`: The eigenvalues of the previous frame for optimization. (default: `[1, 1, 1]`)
-- `maxiter`: the maximum number of iterations before the algorithm times out (default: `10e2`)
-- `converge_radius`: stopping condition for the algorithm
-
-
-**Output:** 
-- `M`: eigenvalues for the cluster's mass matrix
-- `evecs`: the eigenvectors of the cluster's mass matrix. Used largely for debugging and visualization of the coordinate system.
-
-### `extract_ratios.py`
-This file calls the `iterate` function as described previously and formats the data for later use. To use this script on (for example) the 1.2 data, type in the command line: 
-
-     python extract_ratios.py 1p2
-
-**Input**
-- nbody6++ data in the following directory format: `../data/outputs_*p*/conf3s/`
-
-**Output**
-- `../data/pickled_data/*p*/M.pkl`: the (ordered) eigenvalues of the cluster's mass matrix in each frame. When unpickled, this will give a 3xN matrix, where N is the number of frames from the nbody6++ data.
-- `../data/pickled_data/*p*/T.pkl`: the timestamps of each frame. When unpickled, will give a 1xN matrix, where N is the number of frames from the nbody6++ data.
-- `../data/pickled_data/cluster_data.pkl`: data on the cluster to calculate the half-mass relaxation time. When unpickled, will give a list with two values. The first is the number of bodies in the cluster, and the second is the half-mass radius of the cluster. 
-
-### `extract_ratios_script.sh`
-
-This is a simple shell script to automate the extraction process
-
-### `ratios_graphing.py`
-
+These files run various analyses on NBODY6++ screenshots. Detailed descriptions of what these scripts do [WILL BE ADDED SHORTLY].
