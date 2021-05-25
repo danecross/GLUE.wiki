@@ -4,8 +4,11 @@ Welcome to the SIDM_globular_clusers wiki!
 *  **GLUE structure**
 
     Gives an overview of the directory structure
-*  **Documentation `axis_convergence.py`**
+*  **Axis Convergence Documentation**
 
     Lists the usable functions of `axis_convergence.py` located in the `lib` directory
-*  **Documentation `snapshot_analysis.py`**
+*  **Shell Analysis Documentation**
+
+    Lists the usable functions of `constant_density_shells.py` located in the `lib` directory
+
     
