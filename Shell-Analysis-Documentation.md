@@ -1,4 +1,6 @@
 
+The implementation can be found in `~/lib/constant_density_shells.py`
+
 This portion of the code determines if a shell of (2D) data is constant density. Since shells can be any odd shape, calculating the exact expected eigenvalues of a constant density shell can get very complicated. Instead, we create a shell of constant density with the same dimensions and find the eigenvalues and vectors of the distribution. Then we can compare to the data shell to determine if it's consistent with a constant density shell.
 
 There is only one function call required to retrieve the eigenvalues/eigenvectors of a constant-density shell:
