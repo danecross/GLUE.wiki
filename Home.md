@@ -11,4 +11,8 @@ Welcome to the SIDM_globular_clusers wiki!
 
     Lists the usable functions of `constant_density_shells.py` located in the `lib` directory
 
-    
+*  **[Ellipse Functions Documentation](https://github.com/danecross/GLUE/wiki/Ellipse-Functions-Documentation)**
+
+    Lists the usable functions of `ellipse_functions.py` located in the `lib` directory
+
+   
