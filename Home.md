@@ -1,7 +1,7 @@
 Welcome to the SIDM_globular_clusers wiki! 
 
 ### Table of Contents:
-*  **Axis Ratio Simulations**
+*  **GLUE structure**
 
     Gives an overview of the directory structure
 *  **Documentation `axis_convergence.py`**
