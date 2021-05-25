@@ -18,7 +18,7 @@ Documentation [here](https://github.com/danecross/GLUE/wiki/Shell-Analysis-Docum
 ### `ellipse_functions.py`
 Some basic ellipse functions used in the above scripts
 
-Documentation [here](not.yet)
+Documentation [here](https://github.com/danecross/GLUE/wiki/Ellipse-Functions-Documentation)
 
 ### `nbody6pp_out.py`
 Script to extract data from NBODY6++ outputs. Written by [Vaclav Pavlik](https://www.astro.indiana.edu/faculty/pavlik.shtml)
