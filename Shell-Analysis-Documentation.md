@@ -7,11 +7,11 @@ There is only one function call required to retrieve the eigenvalues/eigenvector
 
 ### ```constant_density_eigs(lower_ellipse, upper_ellipse, num_stars)```
 
-Extracts the best fit eigenvalues of the mass matrices for a constant density ellipse, with density `num_stars`/(area of shape).
+Extracts the best fit eigenvalues of the mass matrices for a constant density ellipse, with density `num_stars`/(area of shape). If the ellipses are rotated, the angle alpha can be added to the `lower_ellipse` or `upper_ellipse` argument as shown below.
 
 **Input**
-- `lower_ellipse`: (semi-major length, semi-minor length) for the inner ellipse (`tuple`)
-- `upper_ellipse`: (semi-major length, semi-minor length) for the outer ellipse (`tuple`)
+- `lower_ellipse`: (semi-major length, semi-minor length, **alpha**) for the inner ellipse (`tuple`) [**alpha is optional**]
+- `upper_ellipse`: (semi-major length, semi-minor length, **alpha**) for the outer ellipse (`tuple`) [**alpha is optional**]
 - `num_stars`: number of stars in the shell. This will determine how dense the shape is. The more dense, the more accurate the results, but also the slower the calculation (`int`)
 
 **Output**
