@@ -23,14 +23,15 @@ Calculates the eccentricity of an ellipse given a semi-major and semi-minor axis
 **Output**
 - `e`: eccentricity
 
-### ```r(theta, a, b)```
+### ```r(theta, a, b, alpha=0)```
 
-returns the distance from the origin for a point on an ellipse and angle theta from x-axis with (semi-major, semiminor) = (a, b)
+returns the distance from the origin for a point on an ellipse and angle theta from x-axis with (semi-major, semiminor) = (a, b) and semi-major's angle from the x-axis alpha.
 
 **Input**
 - `theta`: angle from the +x-axis (`float`)
 - `a`: semi-major axis (`float`)
 - `b`: semi-minor axis (`float`)
+- `alpha`: (optional) the angle the semi-major axis makes with the x-axis. (default: `0`)
 
 **Output**
 - `r`: distance from the origin on an ellipse at angle theta from +x-axis
@@ -47,14 +48,15 @@ cuts out all stars within lower_ellipse (with semi-major axis a) and all stars o
 **Output**
 - `ellipse_cut`: cut of data between the two specified ellipses
 
-### ```ellipse_cut(p, lower_ellipse, upper_ellipse)```
+### ```ellipse_cut(p, lower_ellipse, upper_ellipse, center=(0,0))```
 
 cuts out all stars within lower_ellipse (with semi-major axis a) and all stars outside of the ellipse that has semi-major axis a' = a + diff but DIFFERENT eccentricity
 
 **Input**
 - `p`: data to cut (`numpy nd-array`)
-- `lower_ellipse`: (semi-major axis, semi-minor axis) of inner ellipse (`tuple`)
-- `upper_ellipse`: (semi-major axis, semi-minor axis) of outer ellipse (`tuple`)
+- `lower_ellipse`: (semi-major axis, semi-minor axis, **alpha**) of inner ellipse (`tuple`) [**alpha is optional**] 
+- `upper_ellipse`: (semi-major axis, semi-minor axis, **alpha**) of outer ellipse (`tuple`) [**alpha is optional**]
+- `center`: (optional) the offset of the cut from the center (default: `(0,0)`)
 
 **Output**
 - `ellipse_cut`: cut of data between the two specified ellipses
