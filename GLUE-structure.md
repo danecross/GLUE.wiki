@@ -53,15 +53,27 @@ Tests the 2-dimensional alteration of [Hong et. al.](https://arxiv.org/ct?url=ht
 
 Tests similarly to the above, but will output visualizations of the outputs. Visualizations can be found in `~/tests/iterate_test_pngs`. The "correct" outputs are in the github under this path.
 
-### `test_cds.py`
+### `test_cds_basic.py`
 
 to run this test:
 
 ```
-python test_cds.py [num_stars]
+cd tests/
+python test_cds_basic.py [num_stars]
 ```
 
 This will run 7 tests with 7 visual outputs in `~/tests/cds_test_pngs`. The "correct" outputs are in the github under this path. 
+
+### `test_cds_rotated.py`
+
+to run this test:
+
+```
+cd tests/
+python test_cds_rotated.py [num_stars]
+```
+
+This will run tests similar to the basic cds tests, just with rotated ellipses for cuts. Notably, there is an extra test for an inner ellipse which is rotates, analysis follows. 
 
 ### `test_ellipse_functions.py`
 
