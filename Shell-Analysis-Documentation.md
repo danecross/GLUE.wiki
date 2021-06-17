@@ -7,7 +7,7 @@ There is only one function call required to retrieve the eigenvalues/eigenvector
 
 ### ```shell_fit_2D(p, lower_ellipse, sep, guesses_per_branch=50, numiter=2, b_upper_guess=None, b_resolution=None, alpha_resolution=2*np.pi/3)```
 
-Finds the best fit semi-minor axis that gives eigenvectors closest to a constant density shell of specified dimensions.
+Finds the best fit semi-minor axis that gives eigenvectors closest to a constant density shell of specified dimensions. Tests are parallelized and optimized.
 
 **Input**
 - `p`: position data for N stars in cluster (`nd-array`, size=[2,N])
