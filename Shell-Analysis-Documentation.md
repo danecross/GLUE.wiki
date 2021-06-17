@@ -21,6 +21,19 @@ Finds the best fit semi-minor axis that gives eigenvectors closest to a constant
 **Output**
 - `upper_ellipse`: (semi-major length, semi-minor length, alpha) for the best-fit outer ellipse (`tuple`)
 
+### ```analyze_runs(Ms, evecs)```
+
+If shell analysis is run multiple times, calculates the averages and standard error of the set of runs.
+
+**Input**
+- `Ms`: list of fit eigenvalues for each run (Mx, My, Mz)  (`list`)
+- `evecs`: list of fit eigenvectors for each run (Vx, Vy, Vz)   (`2D list`)
+
+**Output**
+- `M_avg`: average M (`1D array`)
+- `evecs_avg`: average evecs [TODO]
+- `err`: standard error of M measurements
+
 
 ### ```constant_density_eigs(lower_ellipse, upper_ellipse, num_stars)```
 
